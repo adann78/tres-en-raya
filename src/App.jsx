@@ -58,7 +58,7 @@ console.log('render..')
     setTurn(newTurn)
     //guardar la partida
     window.localStorage.setItem('board', JSON.stringify(newBoard))
-    window.localStorage.setItem('turn', JSON.stringify(newBoard))
+    window.localStorage.setItem('turn', newTurn)
     const newWinner = checkWinner(newBoard)
     if (newWinner) {
       confetti()
@@ -74,7 +74,7 @@ console.log('render..')
 
   return (
     <main className="board">
-      <h1>Tic Tac Toe</h1>
+      <h2>Juego del gato</h2>
       <button onClick={resetGame}>Reset del juego</button>
       <section className="game">
         {
